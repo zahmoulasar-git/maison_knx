@@ -8,7 +8,6 @@ Mini-projet KNX : maison de cinq pièces (Cuisine, Toilettes, Séjour, Chambre, 
 | --- | --- |
 | `ets/` | Les 6 projets ETS (.knxproj) : éclairage, automatisation, volets, chauffage, supervision, confort et énergie |
 | `simulateur/` | `Simulateur_KNX_Maison.html` : page web autonome qui lit les fichiers .knxproj et simule la maison (s'ouvre par double-clic) |
-| `rapport/` | Rapport du projet (PDF et Word) |
 
 ## Sous-projets
 
